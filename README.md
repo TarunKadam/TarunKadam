@@ -227,7 +227,6 @@ I'm interested in **Software Development, Artificial Intelligence, Machine Learn
 - Qualified among the **top 10% in NSEP/IAPT**.
 - Earned 17 AA/AB grades in coursework at IIT Bombay, including an AA in Artificial Intelligence and Data Science.
 - Earned a Certificate of Excellence in the national-level NSTSE.
-- Secured AIR 87 in the Aakash National Talent Hunt Exam across 285+ centres, earning a 100% scholarship.
 
 ---
 
