@@ -1,4 +1,4 @@
-# Hi, I'm Tarun Kadam 👋
+# Hi, I'm Tarun Kadam
 
 🎓 **Pre-final Undergraduate Student at IIT Bombay** | B.Tech. Civil Engineering | Minor in Computer Science and Engineering
 
