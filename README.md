@@ -1,13 +1,13 @@
 # Hi, I'm Tarun Kadam 👋
 
-🎓 **Undergraduate Student at IIT Bombay** | B.Tech. Civil Engineering | Minor in Computer Science and Engineering
+🎓 **Pre-final Undergraduate Student at IIT Bombay** | B.Tech. Civil Engineering | Minor in Computer Science and Engineering
 
 I'm interested in **Software Development, Artificial Intelligence, Machine Learning, and Agentic AI**. I enjoy building practical applications, experimenting with ML models, and exploring how AI systems can solve real-world problems.
 
-- 🎓 Indian Institute of Technology Bombay
-- 💻 Interested in SDE, AI/ML, and AI Engineering
-- 🌱 Exploring LLMs, Agentic AI, NLP, and ML systems
-- 📫 GitHub: [TarunKadam](https://github.com/TarunKadam)
+- Indian Institute of Technology Bombay
+- Interested in SDE, AI/ML, and AI Engineering
+- Exploring LLMs, Agentic AI, NLP, and ML systems
+- GitHub: [TarunKadam](https://github.com/TarunKadam)
 
 ---
 
@@ -33,7 +33,7 @@ I'm interested in **Software Development, Artificial Intelligence, Machine Learn
 
 **Tools & Software**
 - Git, GitHub, VS Code, Jupyter Notebook
-- Figma, Autodesk Fusion 360, EasyEDA, EPANET, MS Office
+- Figma, Autodesk Fusion 360, ETABS, EasyEDA, EPANET, MS Office
 
 ---
 
@@ -48,6 +48,7 @@ I'm interested in **Software Development, Artificial Intelligence, Machine Learn
 - Reviewed 38 research papers, 12 hospital websites, and 6 applications to develop an 11-mask feature-selection framework.
 - Implemented repeated 10-fold cross-validation and SHAP-based feature analysis across 66 configurations.
 - Achieved **98.2% accuracy and 0.984 F1-score** using a Gaussian model, outperforming five ML/DL models.
+- Link: https://drive.google.com/file/d/17F07sAKhQxrJN0wYwEC4N2K_wOcD9E_2/view?usp=sharing
 
 ### Real-Time Forex Trader Anomaly Detection Engine
 *Self Project | Apr 2026*
@@ -56,6 +57,7 @@ I'm interested in **Software Development, Artificial Intelligence, Machine Learn
 - Developed a Polars-based pipeline computing rolling statistics, z-scores, and anomaly proxies from synthetic trading data.
 - Integrated Kafka and Redpanda for anomaly alerting.
 - Applied SHAP interpretability and benchmarked models using precision, recall, and F1-score.
+- Link: https://github.com/TarunKadam/Invition_final
 
 ### MNIST Digit Classifier
 *Winter in Data Science – Analytics Club, IIT Bombay | Dec 2024*
@@ -70,15 +72,6 @@ I'm interested in **Software Development, Artificial Intelligence, Machine Learn
 
 ## 2. Generative AI, NLP & Knowledge Graph Projects
 
-### Legal Court Companion
-*AI Community, IIT Bombay × Anthropic Claude Hackathon | May 2026*
-
-- Built an AI-powered legal assistant delivering statute-grounded court guidance for self-represented litigants.
-- Engineered a 5-node LangGraph pipeline for orchestration, automated drafting, verification, and hearing assistance.
-- Architected a multi-agent RAG system using Claude, ChromaDB, and BGE-M3 for law-grounded retrieval.
-- Automated legal drafting and cross-model verification using Jinja2 and YAML checklists.
-- Developed workflows for legal aid, hearing preparation, and limitation tracking using Streamlit, PyMuPDF, and SQLModel.
-
 ### RAG-Powered Policy Assistant
 *Recruitment Assignment – Unloq | May 2026*
 
@@ -86,6 +79,8 @@ I'm interested in **Software Development, Artificial Intelligence, Machine Learn
 - Engineered semantic chunking, all-MiniLM-L6-v2 embeddings, cosine-similarity retrieval, and MMR re-ranking.
 - Built an evaluation harness measuring fact recall, citation accuracy, hallucination rate, and out-of-scope refusal.
 
+- Link: https://github.com/TarunKadam/Unloc_Case_TarunK
+  
 ### Memory Graph Explorer for Email Corpus Analysis
 *Self Project | Mar 2026*
 
@@ -93,6 +88,8 @@ I'm interested in **Software Development, Artificial Intelligence, Machine Learn
 - Extracted entities, claims, and evidence from **500K+ Enron emails** using BERT NER and regex-based text cleaning.
 - Applied fuzzy-matching canonicalization with an 85% threshold for entity deduplication.
 - Modeled a temporally versioned graph in Neo4j using an Entity → Claim → Evidence structure to preserve historical fact changes.
+
+- Link: https://github.com/TarunKadam/Tarun_Layer10
 
 ### Sentiment Analysis of Movie Reviews
 *Self Project | May 2025*
@@ -164,13 +161,11 @@ I'm interested in **Software Development, Artificial Intelligence, Machine Learn
 
 [GitHub Repository](https://github.com/TarunKadam/Projects/tree/main/ASMP_Website)
 
----
 
 ## 5. Course Projects
 
 ### LLM Reasoning Faithfulness: Internal Analysis and Counterfactual Training
 *CS769 – Optimization in Machine Learning | Sep 2026 – Nov 2026*
-
 - Designed counterfactual interventions involving premise changes, reasoning errors, and irrelevant inputs.
 - Fine-tuned Qwen2.5-VL-3B using LoRA with counterfactual, rubric, outcome-only, and paired-control rewards.
 - Achieved **30.2% ViRL accuracy**, outperforming outcome-only training (26.0%) and approaching paired-control training (29.2%).
@@ -185,6 +180,7 @@ I'm interested in **Software Development, Artificial Intelligence, Machine Learn
 - Evaluated five ML/DL models, with Random Forest achieving the highest accuracy of **69.21%** and Macro-F1 of **0.467**.
 - Developed a Streamlit application for raster classification, thematic map visualisation, and land-cover area analysis.
 - Link: https://drive.google.com/file/d/17MEZbtEgW_Dw0e9a3lWuPd3b8bPUJI70/view?usp=sharing
+- Website: https://satellite-urban-classification.streamlit.app/
 
 ### Low-Light Image Enhancement: A Comparative Analysis
 *CE663 – Fundamentals of Digital Image Processing | Nov 2026*
